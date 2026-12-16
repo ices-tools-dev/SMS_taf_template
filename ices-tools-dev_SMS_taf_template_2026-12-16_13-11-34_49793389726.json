@@ -1,0 +1,17 @@
+{
+  "repository": "ices-tools-dev_SMS_taf_template",
+  "timestamp": "2026-12-16T13:11:34",
+  "profile": "pre-run",
+  "taf_version": "4.4.0",
+  "qctaf_version": "1.0.0",
+  "qc_hash": "unknown",
+  "github_sha": "522413c0d6e62d8c5318e00d510218802c7edd6d",
+  "github_run_id": "49793389726",
+  "isPrivate": "",
+  "updatedAt": "",
+  "passed_checks": ["dir.exists", "qc.boot.exists", "qc.data.bib.exists", "qc.data.bib.valid", "qc.data.declared", "qc.software.bib.exists", "qc.software.bib.valid", "qc.software.declared", "qc.initial.data", "qc.any.scripts.exist", "qc.only.relative.paths"],
+  "warning_checks": "qc.all.scripts.exist",
+  "failed_checks": [],
+  "skipped_checks": [],
+  "passed": true
+}

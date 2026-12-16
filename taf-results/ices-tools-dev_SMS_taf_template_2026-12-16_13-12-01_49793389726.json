@@ -1,0 +1,18 @@
+{
+  "repository": "ices-tools-dev_SMS_taf_template",
+  "timestamp": "2026-12-16T13:12:01",
+  "taf_version": "4.4.0",
+  "qctaf_version": "1.0.0",
+  "github_sha": "522413c0d6e62d8c5318e00d510218802c7edd6d",
+  "github_run_id": "49793389726",
+  "dependencies": {
+    "missing": "smsR",
+    "failed": "smsR"
+  },
+  "boot_passed": false,
+  "runs_passed": false,
+  "script_status": [],
+  "collected_directories": [],
+  "results_directory": "taf-results",
+  "passed": false
+}
